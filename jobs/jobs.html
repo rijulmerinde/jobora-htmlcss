@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jobora</title>
+    <link rel="stylesheet" href="../style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav id="navbar" class="obj">
+            <a href="../index.html"><img class="logo" src="../images/jobora.png"></a>
+            <ul>
+                <li><a href="../index.html"> Home </a></li>
+                <li><a href="jobs.html"> Jobs </a></li>
+                <li><a href="../contact.html"> Contact </a></li>
+                <li><button id="btn1" onclick="window.location.href='../progress.html'">Join</button></li>
+            </ul>
+
+            <i id="bar" class='bx bx-menu'></i>
+        </nav>
+    </header>
+
+     <section class="listings section-space obj">
+        <h2>Jobs in demand</h2>
+        <p>Explore the most sought-after job opportunities 
+            across various industries and locations.</p>
+            
+        <ul class="job-types">
+            <li class="active" data-target="all">Recent Jobs</li>
+            <li data-target="freelancer">Freelancer</li>
+            <li data-target="fulltime">Full-time</li>
+            <li data-target="parttime">Part Time</li>
+        </ul>
+        <ul class="joblisting" id="jobcard">
+            <!--<li data-item="fulltime" class="job-box">
+                <img src="../images/google.png" alt="Google logo">
+                <h3>Google</h3>
+                <p>60 LPA</p>
+                <span>Full-time</span>
+            </li>-->
+        </ul>
+     </section>   
+
+    <footer class="footer">
+        <div class="obj">
+            <div class="top">
+                <div class="brand">
+                    <div class="brand-name">
+                        <img src="../images/jobora.png" alt="fail">
+                    </div>
+                    <p>Search your desired jobs. Find opportunities. Build your future.</p>
+                </div>
+                <div class="social-links">
+                    <a href="https://x.com"><i class="bx bxl-twitter"></i></a>
+                    <a href="https://instagram.com"><i class="bx bxl-instagram"></i></a>
+                    <a href="https://facebook.com"><i class="bx bxl-facebook"></i></a>
+                </div>
+            </div>
+            <div class="bottom">
+                <div>
+                    <h3>Job Seekers</h3>
+                    <a href="jobs.html">Browse Jobs</a>
+                    <a href="#">Career Advice</a>
+                    <a href="#">Create Profile</a>
+                </div>
+                <div>
+                    <h3>Employers</h3>
+                    <a href="#">Post a Job</a>
+                    <a href="#">Find Candidates</a>
+                    <a href="../progress.html">Contact Us</a>
+                </div>
+                <div>
+                    <h3>Company</h3>
+                    <a href="#">About Us</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+                <p>&copy; 2025 Jobora. All rights reserved.</p>
+            </div>
+        </div>
+        
+    </footer>
+    <script src="../toggle.js"></script>
+    <script src="jobs-list.js"></script>
+    <script src="jobsearch.js"></script>
+    <script src="jobs-filter.js"></script>
+    
+</body>
+</html>
